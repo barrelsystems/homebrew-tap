@@ -1,25 +1,25 @@
 class Barrel < Formula
   desc "Register and track desktop app releases with Barrel."
   homepage "https://barrel.codes"
-  version "0.1.0-beta.1"
+  version "0.1.0-beta.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.1/barrel-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "76ab15bad2d48e53086f9b23b992b40a11cc17591c8ed2aad437b0d40974bae0"
+      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.2/barrel-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "1acd5d849ff5f5307e48b39d34cfcb34066f2eb7920bfdfd94b6fde2d7dba9a5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.1/barrel-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "10f934e2cdcffd83ab8f8668a315c9f525d645c5b66f592063f0c3c8f9255d43"
+      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.2/barrel-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "24e7b9b1506f1eccd09e65ca8535a6a94102300f277cda53844fe8648cd594c6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.1/barrel-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "657bdc1d5fa556cf5c60ea372f89d2bbf66df6e8e46a79d17b5b4fe3bb1d8bd4"
+      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.2/barrel-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ce24569df5296db4a02cb1560da5e11555bc3d7769246a4e1526336a1fed0497"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.1/barrel-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c5ee587b63254f1bfa7b8a16d2068ae2ba7f18bce7198975f9b6b4e115d54709"
+      url "https://github.com/barrelsystems/cli/releases/download/v0.1.0-beta.2/barrel-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1446379ce2a77603f1799f99d8af084d8e84a9abe8eb60cdaeebe6838d3864a6"
     end
   end
   license "Apache-2.0"
